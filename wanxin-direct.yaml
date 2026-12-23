@@ -36,3 +36,4 @@ payload:
   - DOMAIN-SUFFIX,doh.pub
   - DOMAIN-SUFFIX,dot.pub
   - DOMAIN-SUFFIX,onedns.net
+  - DOMAIN-SUFFIX,ikuai.autman.cn
